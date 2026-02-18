@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAMAZAN IFTARI AND DINNER</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <span class="crescent">🌙</span>
+                    <h1>RAMAZAN IFTARI AND DINNER</h1>
+                </div>
+                <p class="subtitle">30 Days of Delicious Recipes</p>
+            </div>
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span id="currentDay">Day 1</span>
+                    <span id="progressPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search day..." class="search-input">
+                <button id="searchBtn" class="search-btn">🔍</button>
+            </div>
+
+            <div class="days-grid" id="daysGrid">
+                <!-- Days will be dynamically generated -->
+            </div>
+        </main>
+
+        <!-- Recipe Modal -->
+        <div class="modal" id="recipeModal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose">&times;</button>
+                <div class="modal-header">
+                    <span class="modal-day" id="modalDay">Day 1</span>
+                    <h2 id="modalTitle">Recipe Title</h2>
+                </div>
+                <div class="modal-body">
+                    <div class="recipe-category" id="modalCategory">Iftari & Dinner</div>
+                    <div class="recipe-time">
+                        <span class="time-item">⏱️ <span id="modalTime">30 mins</span></span>
+                        <span class="time-item">👥 <span id="modalServings">4 servings</span></span>
+                    </div>
+                    <div class="dual-meal-container">
+                        <div class="dual-meal iftari-meal">
+                            <h3>🌙 Iftari Recipe</h3>
+                            <a href="#" target="_blank" id="iftariLink" class="recipe-btn iftari-btn">
+                                📖 View Iftari Recipe
+                            </a>
+                            <div class="ingredients-section">
+                                <h4>Iftari Ingredients</h4>
+                                <ul id="iftariIngredients"></ul>
+                            </div>
+                            <p class="meal-description" id="iftariDescription"></p>
+                        </div>
+                        <div class="meal-divider-line"></div>
+                        <div class="dual-meal dinner-meal">
+                            <h3>🍽️ Dinner Recipe</h3>
+                            <a href="#" target="_blank" id="dinnerLink" class="recipe-btn dinner-btn">
+                                📖 View Dinner Recipe
+                            </a>
+                            <div class="ingredients-section">
+                                <h4>Dinner Ingredients</h4>
+                                <ul id="dinnerIngredients"></ul>
+                            </div>
+                            <p class="meal-description" id="dinnerDescription"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>🌟 Ramadan Mubarak! May your fasts be blessed.</p>
+            <p class="footer-note">Made with ❤️ for the Muslim Ummah</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
